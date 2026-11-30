@@ -42,11 +42,4 @@ docker compose down
 See [database.md](database.md) for schema, API endpoints, manual SQL
 CRUD examples, backups, and CentOS firewall instructions.
 
-## Preview
 
-[Hosted demo](https://themewagon.github.io/shadcn-admin/)
-
-## License
-
-MIT. Design and code copyright Sat Naing and the development team; distributed
-by ThemeWagon.
