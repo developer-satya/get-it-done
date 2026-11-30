@@ -1,6 +1,6 @@
-# Shadcn Admin
+# Get It Done
 
-Shadcn Admin is a React/Tailwind admin dashboard backed by a Node API,
+Get It Done is a React/Tailwind admin dashboard backed by a Node API,
 PostgreSQL, Prisma, and Apache. The complete application runs with Docker
 Compose; no host-side Node or npm process is required.
 
