@@ -67,8 +67,7 @@ The project infrastructure includes a Jenkins server, a Linux server for Staging
 | Kubernetes Worker 1 | `BTSLK8SWN01` | `10.149.226.27` | Kubernetes worker node |
 | Kubernetes Worker 2 | `BTSLK8SWN02` | `10.149.226.28` | Kubernetes worker node |
 
-> **Security note:** The IP addresses above are private network addresses. Review this table before publishing the repository publicly. Remove internal IP addresses, hostnames, usernames, login URLs, credentials, tokens, and other sensitive details if the repository or documentation will be public.
-> 
+> **Note:** The IP addresses above are private network addresses and are not publicly accessible.
 
 ## Technology Stack
 
